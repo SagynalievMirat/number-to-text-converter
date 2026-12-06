@@ -6,10 +6,7 @@ import java.nio.file.Path;
 import java.util.List;
 import java.util.stream.Stream;
 
-/**
- * Читает входные файлы из tests/input, вызывает конвертер
- * и сравнивает результат с файлами из tests/expected с тем же именем.
- */
+
 public class TestRunner {
 
     private static final Path INPUT_DIR = Path.of("tests", "input");
